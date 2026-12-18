@@ -86,6 +86,10 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 
 想看一字不改的 SRD 譯文，請到 [SRD 5.2.1 繁體中文翻譯](https://github.com/DragonicNotes/srd-5.2.1-cht-dn)。
 
+## 製作
+
+本書由老翰整理編排，過程中使用 AI 工具 Claude（Anthropic）協助：挑選與編排 SRD 段落、比對與修訂用詞、檢查授權與商標用字，以及撰寫產生本書的程式。編排方式與用詞的決定由老翰確認。
+
 ## 授權
 
 This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
