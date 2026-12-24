@@ -40,15 +40,17 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 - 重新編排：依入門規則的需要挑選段落、調整順序與標題層級，沒有收錄 SRD 的全部內容。
 - 用詞：原文寫 Game Master 時譯為「遊戲主持人」，寫縮寫 GM 時保留「GM」；章節標題與導讀一律寫「遊戲主持人」。
 - SRD 原文有 3 處提到遊戲的商標名稱，改寫成「本遊戲」「這個遊戲」：第 1 章〈遊戲節奏〉兩處、第 2 章〈從更高等級開始〉一處。
-- 另外修訂了 620 個用詞：
+- 另外修訂了 660 個用詞：
 
 | 英文 | 原譯本 | 本書 |
 |---|---|---|
 | Ability Score Improvement | 屬性提升 | 屬性值提升 |
 | Aboleth | 深潛者 | 底棲魔魚 |
+| Acid Absorption | 酸液吸收 | 酸蝕吸收 |
 | Acid Arrow | 酸液箭 | 強酸箭 |
 | Agile | 靈巧 | 矯捷 |
 | Alarm | 警戒術 | 警報術 |
+| Ammunition of Slaying | 殺戮彈藥 | 屠滅彈藥 |
 | Animal Friendship | 馴獸術 | 化獸為友 |
 | Animal Messenger | 動物使者 | 動物信使 |
 | Animal Shapes | 野獸變形術 | 獸群化形 |
@@ -69,7 +71,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Arcanist's Magic Aura | 祕術士的魔法靈氣 | 奧術師的魔法靈光 |
 | Area of Effect | 範圍效果 | 效果範圍 |
 | Armor of Invulnerability | 無敵護甲 | 堅不可摧護甲 |
-| Arrow-Catching Shield | 擋箭盾 | 引箭盾 |
+| Arrow-Catching Shield | 擋箭盾 | 捕箭盾 |
 | Attunement | 調諧 | 同調 |
 | Augury | 占卜術 | 卜筮術 |
 | Aura | 光環 | 靈光 |
@@ -150,6 +152,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Cold | 冷凍 | 寒冷 |
 | College of Lore | 傳說學院 | 逸聞學院 |
 | Color Spray | 眩光爆 | 七彩噴射 |
+| Colossus Slayer | 巨獸殺手 | 巨獸屠滅者 |
 | Commune | 交流神諭 | 通神術 |
 | Commune with Nature | 自然交流 | 問道自然 |
 | Comprehend Languages | 領悟語言術 | 通曉語言 |
@@ -181,6 +184,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Creation | 創造術 | 造物術 |
 | Crystal Ball of True Seeing | 真實視覺水晶球 | 真知水晶球 |
 | Cube of Force | 力場立方體 | 力場魔方 |
+| Cubic Gate | 立方門 | 界門魔方 |
 | Cure Wounds | 治療傷口 | 療傷術 |
 | Dagger of Venom | 毒液匕首 | 淬毒匕首 |
 | Damage Threshold | 傷害耐受度 | 傷害門檻 |
@@ -188,6 +192,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Daylight | 日光術 | 晝明術 |
 | Death Dog | 死亡犬 | 亡命惡犬 |
 | Death Glare | 死亡凝視 | 死亡怒視 |
+| Death Throes | 死亡痛楚 | 死亡焚爆 |
 | Death Ward | 死亡守護 | 防死護咒 |
 | Decanter of Endless Water | 無盡之水瓶 | 無盡水瓶 |
 | Delayed Blast Fireball | 遲爆火球術 | 延遲爆裂火球 |
@@ -212,8 +217,9 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Djinni | 鎮尼 | 鎮尼（氣巨靈） |
 | Dominate Person | 支配人類 | 支配類人 |
 | Doppelganger | 幻形怪 | 變形怪 |
+| Draconic Flight | 龍裔飛翔 | 龍裔飛行 |
 | Draft Horse | 挽馬 | 輓馬 |
-| Dragon Slayer | 屠龍劍 | 屠龍者 |
+| Dragon Slayer | 屠龍劍 | 巨龍屠滅者 |
 | Dragon's Breath | 龍息 | 龍息術 |
 | Drain Life | 汲取生命 | 吸取生命 |
 | Dreadful Glare | 駭人凝視 | 恐怖怒視 |
@@ -245,6 +251,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Entangle | 纏繞術 | 糾纏術 |
 | Enthrall | 魅惑心神 | 注目術 |
 | Ephemeral | 飄渺 | 轉瞬即逝 |
+| Escape the Horde | 脫離群敵 | 逃離眾敵 |
 | Ethereal Sight | 以太視覺 | 以太視界 |
 | Etherealness | 以太化術 | 以太化 |
 | Ettercap | 蛛魔 | 伊特卡蛛怪 |
@@ -276,6 +283,8 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Fling | 投擲 | 甩投 |
 | Floating Disk | 漂浮圓盤 | 浮碟術 |
 | Flurry of Blows | 連擊 | 疾風連擊 |
+| Fly (spell) | 飛行 | 飛行術 |
+| Foe Slayer | 屠敵者 | 眾敵屠滅者 |
 | Fog Cloud | 迷霧術 | 雲霧術 |
 | Font of Inspiration | 靈感之泉 | 激勵之泉 |
 | Forbiddance | 禁制結界 | 禁制術 |
@@ -303,6 +312,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Giant Octopus | 巨型章魚 | 巨章魚 |
 | Giant Owl | 巨鴞 | 巨貓頭鷹 |
 | Giant Scorpion | 巨型蠍子 | 巨蠍 |
+| Giant Slayer | 屠巨劍 | 巨人屠滅者 |
 | Giant Spider | 巨蛛 | 巨蜘蛛 |
 | Giant Vulture | 巨兀鷲 | 巨禿鷲 |
 | Gibbering | 喋喋不休 | 囈語 |
@@ -313,13 +323,14 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Glibness | 巧言術 | 花言巧語 |
 | Globe of Invulnerability | 無敵結界 | 法術無效結界 |
 | Gloves of Missile Snaring | 攫矢手套 | 避矢奪箭手套 |
+| Gloves of Swimming and Climbing | 泅泳攀爬手套 | 攀泳手套 |
 | Glyph of Warding | 防護符文 | 守衛銘文 |
 | Gold Dragon Wyrmling | 金幼龍 | 金龍幼龍 |
 | Golem | 巨像 | 魔像 |
 | Goliath | 巨人裔 | 歌利亞 |
 | Goodberry | 恩賜漿果 | 神莓術 |
 | Grappled | 擒抱 | 受擒 |
-| Grappler | 擒拿高手 | 擒抱 |
+| Grappler | 擒拿高手 | 擒抱者 |
 | Grease | 油滑術 | 油膩術 |
 | Green Dragon Wyrmling | 綠幼龍 | 綠龍幼龍 |
 | Green Hag | 綠巫婆 | 綠鬼婆 |
@@ -370,6 +381,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Ice Storm | 冰雹風暴 | 冰風暴 |
 | Ignan | 伊格南語 | 火族語 |
 | Illumination | 光照／發光 | 照明 |
+| Illusions | 幻術 | 幻象 |
 | Illusory Script | 幻象密文 | 迷幻手稿 |
 | Immovable Rod | 不動桿 | 不動權杖 |
 | Immutable Form | 不變形軀 | 不變形態 |
@@ -379,6 +391,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Incubus | 男魅魔 | 夢魔 |
 | Indomitable | 不屈不撓 | 不屈 |
 | Indomitable Might | 不屈偉力 | 不屈勇武 |
+| Infernal Tail | 煉獄尾刺 | 煉獄尾擊 |
 | Inflict Wounds | 造成傷口 | 致傷術 |
 | Inscrutable | 高深莫測 | 神祕莫測 |
 | Insect Plague | 蟲群肆虐 | 疫病蟲群 |
@@ -412,6 +425,8 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Mace of Smiting | 制裁釘頭錘 | 打擊之錘 |
 | Mace of Terror | 恐懼釘頭錘 | 恐懼之錘 |
 | Mage | 法師 | 魔法師 |
+| Magic (action) | 施法 | 魔法 |
+| Magic action | 施法動作 | 魔法動作 |
 | Magic Circle | 魔法法陣 | 防護法陣 |
 | Magic Initiate | 初窺魔法 | 魔法學徒 |
 | Magic Jar | 魔法魂瓶 | 魔魂壺 |
@@ -421,7 +436,10 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Magnificent Mansion | 華麗宅邸 | 豪宅術 |
 | Major Image | 高等幻影 | 強效幻影 |
 | Mammoth | 長毛象 | 猛獁象 |
+| Manual of Bodily Health | 強身秘笈 | 強身健體手冊 |
+| Manual of Gainful Exercise | 健身秘笈 | 增益鍛鍊手冊 |
 | Manual of Golems | 魔像製作秘笈 | 魔像手冊 |
+| Manual of Quickness of Action | 敏捷秘笈 | 迅捷行動手冊 |
 | Marilith | 瑪瑞莉斯 | 六臂蛇魔 |
 | Marvelous Pigments | 神奇顏料 | 驚奇顏料 |
 | Mass Cure Wounds | 群體治療傷口 | 群體療傷術 |
@@ -439,12 +457,14 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Minotaur of Baphomet | 巴弗滅之米諾陶洛斯 | 巴弗滅之牛頭人 |
 | Minotaur Skeleton | 米諾陶洛斯骷髏 | 牛頭人骷髏 |
 | Mirage Arcane | 奧術幻境 | 海市蜃樓 |
+| Mirror of Life Trapping | 困魂鏡 | 攝心鏡 |
 | Mislead | 誤導術 | 假象術 |
 | Misty Step | 迷霧步 | 迷蹤步 |
 | Moonbeam | 月光束 | 月華之光 |
 | Morningstar | 晨星錘 | 釘頭錘 |
 | Mount Celestia | 天堂山 | 天界聖山 |
 | Move Earth | 移動大地 | 地動術 |
+| Multiattack Defense | 多重攻擊防禦 | 防禦多重攻擊 |
 | Mummy Lord | 木乃伊君主 | 木乃伊領主 |
 | Naga | 娜迦 | 納迦 |
 | Nalfeshnee | 納弗申尼 | 判魂魔 |
@@ -465,12 +485,16 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Path of the Berserker | 狂戰士之道 | 狂戰士道途 |
 | Patient Defense | 耐心防禦 | 堅強防禦 |
 | Pearl of Power | 力量珍珠 | 法力再生珍珠 |
+| Periapt of Wound Closure | 癒傷護身符 | 癒合護身符 |
 | Persistent Rage | 持續狂怒 | 持久狂暴 |
 | Phantasmal Force | 虛幻力場 | 魅影之力 |
 | Phantasmal Killer | 幻影殺手 | 魅影殺手 |
+| Phantasms | 幻影 | 幻象 |
 | Phantom Steed | 幻影坐騎 | 魅影駒 |
 | Phase Spider | 相位蛛 | 相位蜘蛛 |
 | Philter of Love | 愛情藥劑 | 迷情媚藥 |
+| Pipes of Haunting | 鬼哭之笛 | 顫慄排笛 |
+| Pipes of the Sewers | 下水道之笛 | 喚鼠排笛 |
 | Pit Fiend | 深淵魔 | 深獄煉魔 |
 | Planar Ally | 位面盟友 | 異界盟友 |
 | Planar Binding | 位面束縛 | 異界誓縛 |
@@ -480,6 +504,8 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Poison Spray | 毒液噴濺 | 毒氣噴射 |
 | Pony | 小馬 | 矮種馬 |
 | Portable Hole | 便攜洞穴 | 次元洞 |
+| Portable Ram | 可攜式破城槌 | 便攜式攻城錘 |
+| Portable Ram (variant) | 攜帶式攻城錘 | 便攜式攻城錘 |
 | Potent Spellcasting | 強效施法 | 強力施法 |
 | Potion of Animal Friendship | 動物友誼藥水 | 化獸為友藥水 |
 | Potion of Gaseous Form | 氣化藥水 | 氣化形體藥水 |
@@ -490,6 +516,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Prismatic Spray | 稜彩噴射 | 虹光噴射 |
 | Prismatic Wall | 稜彩之牆 | 虹光法牆 |
 | Private Sanctum | 私密聖所 | 私人密室 |
+| Probing Telepathy | 探詢心靈感應 | 心靈感應刺探 |
 | Produce Flame | 製造火焰 | 燃火術 |
 | Programmed Illusion | 預設幻象 | 預置幻象 |
 | Project Image | 投影分身 | 投射幻影 |
@@ -502,6 +529,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | rapier | 細劍 | 刺劍 |
 | Ray of Frost | 冰霜射線 | 冷凍射線 |
 | Ray of Sickness | 染病射線 | 致病射線 |
+| Reactive Heads | 反應頭顱 | 多頭反應 |
 | Red Dragon Wyrmling | 紅幼龍 | 紅龍幼龍 |
 | Reel | 拉扯 | 捲收 |
 | Relentless Endurance | 不屈韌性 | 頑強耐性 |
@@ -513,7 +541,9 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Restrained | 束縛 | 受縛 |
 | Reverse Gravity | 逆轉重力 | 反轉重力 |
 | Revivify | 復甦術 | 回生術 |
+| Ring of Animal Influence | 動物感應戒指 | 影響動物戒指 |
 | Ring of Djinni Summoning | 鎮尼召喚戒指 | 氣巨靈召喚戒指 |
+| Ring of Evasion | 迴避戒指 | 反射閃避戒指 |
 | Ring of Invisibility | 隱形戒指 | 隱身戒指 |
 | Ring of Invisibility (variant) | 隱形之戒 | 隱身戒指 |
 | Ring of Mind Shielding | 心靈防護戒指 | 心靈護盾戒指 |
@@ -542,11 +572,13 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Secret Chest | 祕藏寶箱 | 祕藏箱 |
 | See Invisibility | 洞悉隱形 | 識破隱形 |
 | Sending | 傳訊術 | 短訊術 |
+| Sentinel Shield | 哨兵盾 | 哨衛盾 |
 | Shadow | 暗影 | 幽影 |
 | Shambling Mound | 蹣跚土墩 | 蔓生怪 |
 | Shapechange | 變化形體 | 形體變化 |
 | Shatter | 碎裂術 | 粉碎音波 |
 | Shield of Faith | 信仰護盾 | 虔誠護盾 |
+| Shield of Missile Attraction | 引箭盾 | 引彈盾 |
 | Shillelagh | 魔化棍棒 | 橡棍術 |
 | Shining Smite | 光耀重擊 | 閃耀斬 |
 | Shocking Grasp | 電擊之觸 | 電爪 |
@@ -556,6 +588,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Skilled | 多才多藝 | 多能鄙事 |
 | Skillful | 多能 | 一技之長 |
 | Slam | 重擊 | 猛擊 |
+| Slaying Bow | 誅殺弓 | 屠滅之弓 |
 | Sleet Storm | 凍雨風暴 | 雪雨暴 |
 | Smite of Protection | 守護打擊 | 守護斬 |
 | Solar | 光耀天使 | 熾天神侍 |
@@ -567,6 +600,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Speak with Plants | 與植物交談 | 植物交談術 |
 | Spear | 長矛 | 矛 |
 | Specter | 幽魂 | 惡靈 |
+| Spellguard Shield | 護法盾 | 抗法盾 |
 | Sphere of Annihilation | 湮滅球 | 湮滅法球 |
 | Spider Climb | 蜘蛛攀爬 | 蛛行術 |
 | Spike Growth | 尖刺生長 | 荊棘叢生 |
@@ -606,10 +640,13 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Thief | 飛賊 | 竊賊 |
 | Thieves' Cant | 盜賊黑話 | 竊賊黑話 |
 | Thunderclap | 雷鳴掌 | 鳴雷破 |
+| Tome of Clear Thought | 清明思維經典 | 清明思維卷冊 |
+| Tome of Leadership and Influence | 統御與感召經典 | 統御影響卷冊 |
 | Tome of Understanding | 領悟經典 | 通曉卷冊 |
 | Tongues | 通曉語言 | 巧舌術 |
 | Topple | 絆摔 | 掀翻 |
 | Tough | 悍漢 | 硬漢 |
+| Traits | 特徵 | 特質 |
 | Transport via Plants | 植物傳送 | 植行術 |
 | Treasure Sense | 寶藏感知 | 財寶感知 |
 | Tree Stride | 樹閒步 | 樹躍術 |
@@ -626,6 +663,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Uncanny Dodge | 超凡閃避 | 直覺閃避 |
 | Universal Solvent | 萬能溶劑 | 萬溶劑 |
 | Vampire Spawn | 吸血鬼傀儡 | 吸血鬼眷族 |
+| Vanish | 隱沒 | 消失 |
 | Vicious Mockery | 惡言相向 | 惡毒嘲笑 |
 | Vicious Weapon | 殘暴武器 | 惡毒武器 |
 | Violet Fungus | 紫色真菌 | 紫蕈 |
@@ -635,6 +673,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Vulture | 兀鷲 | 禿鷲 |
 | Wall of Force | 力場之牆 | 力場牆術 |
 | Wall of Thorns | 荊棘之牆 | 棘牆術 |
+| Wand of Binding | 束縛魔杖 | 定身魔杖 |
 | Wand of Enemy Detection | 敵蹤探測魔杖 | 搜敵魔杖 |
 | Wand of Secrets | 秘密魔杖 | 探秘魔杖 |
 | Wand of Wonder | 奇蹟魔杖 | 驚奇魔杖 |
@@ -646,6 +685,7 @@ Introductory fantasy roleplaying rules compiled from SRD 5.2.1, in Traditional C
 | Wild Shape | 野性變形 | 荒野變形 |
 | Wind Fan | 風扇 | 造風之扇 |
 | Winged Boots | 飛翼靴 | 飛翼之靴 |
+| Wings of Flying | 飛翔之翼 | 飛行之翼 |
 | Winter Wolf | 寒冬狼 | 冬狼 |
 | Wish | 許願術 | 祈願術 |
 | Withering Touch | 凋朽觸 | 凋零之觸 |
